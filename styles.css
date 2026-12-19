@@ -73,7 +73,7 @@ button:active {
   padding: 56px 0;
 }
 
-.container--highlight {
+.container.container--highlight {
   padding-top: 150px;
 }
 
